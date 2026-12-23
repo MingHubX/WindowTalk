@@ -1,0 +1,37 @@
+WindowTalk OSS · 窗语开源版
+Copyright 2026 WindowTalk contributors
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Independent community application. No endorsement by any upstream project,
+model provider or API provider is implied. Third-party trademarks belong to
+their respective owners.
+
+WindowTalk began as a macOS reimplementation of nyosegawa/muse-talk
+(c1e803d65892ca8b90f7077e8ec1f0e74874257e, Copyright 2026 Sakasegawa).
+https://github.com/nyosegawa/muse-talk
+The user interface, conversation runtime, storage, speech integration and
+DeepSeek client were rewritten in Swift. All coastal scenes are drawn by
+Sources/BayView.swift. No upstream room or face images are included.
+See Resources/ThirdParty/muse-talk-LICENSE.txt.
+
+Character and icon artwork: MissionHub 娘, classic red uniform.
+Copyright 2026 MissionHub Open Source Community (Process Mission).
+https://github.com/missionhub-oss/mascot/tree/7c7d0c83316a75b2908709091d238547674efc6d/characters/missionhub-chan/pets/frames
+Licensed under Apache-2.0. See Resources/ThirdParty/MissionHub-LICENSE.txt
+and Resources/ThirdParty/MissionHub-NOTICE.txt.
+The original PNGs are renamed for emotion selection. WindowTalk frames them
+against a light background and masks the portraits. The app icon is a
+rounded, resized rendering of the waving pose. The character name in this app
+is a user-editable nickname.
+neutral 04-idle-wave, happy 01-idle, laugh 05-happy, shy 18-dangling2,
+surprised 17-dangling, sad 20-sleep2, angry 14-swing-windup, thinking 03-curious,
+troubled 02-idle-blink, sleepy 19-sleep.
+
+The optional local speech feature uses MLX Audio Swift and MLX Swift.
+Dependency revisions are pinned in Engine/Package.resolved. License texts,
+copyright notices, and acknowledgments for the distributed runtime are
+included in Resources/ThirdParty/Dependencies.txt. Within the macOS bundle
+these documents are under Contents/Resources/ThirdParty.
+Qwen3-TTS 1.7B Base by the Qwen team. No weights, recordings or voice
+profiles are distributed. Only model file metadata is included.
+https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16

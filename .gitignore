@@ -1,0 +1,46 @@
+# Build products and IDE state
+.build/
+dist/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# Local settings, secrets and signing material
+.env*
+*.local
+*.pem
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+*.key
+*.keychain*
+credentials.*
+secrets.*
+.netrc
+# Conversation, model and voice data
+journal*.json
+*.log
+*.sqlite*
+*.db
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.wav
+*.mp3
+*.m4a
+*.aiff
+*.flac
+*.ogg
+*.caf
+*.zip
+*.dmg
+*.app/
+Models/
+Voices/
+__pycache__/
